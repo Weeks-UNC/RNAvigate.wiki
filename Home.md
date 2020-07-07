@@ -6,7 +6,7 @@ Each module of this package holds code for different types of data commonly gene
 * For ShapeMapper2 output data:
   * plottingTools.py
 * For ShapeMapper2 standard plots:
-  * shapemapperPlots.py
+  * [shapemapperPlots.py](https://github.com/Weeks-UNC/JNBTools/wiki/shapemapperPlots.py)
 * For RingMapper and PairMapper data:
   * JNBarcPlot.py
 * For BM profile data:
