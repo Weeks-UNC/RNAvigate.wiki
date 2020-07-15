@@ -2,22 +2,25 @@ This module contains various code for plotting correlation data, as well as a py
 
 It contains the following functions:
 ```python
-ctLength(ctfile)
-ignoredToBitmap(logfile, ctfile)
-pairmapSensPPV(pairfile, ctfile)
-corrsToBitmap(corrfile, ctfile, window=1, limit=100)
-ctToBitmap(ctfile)
-pairmapToBitmap(pairfile, ctfile)
-arcPlot(ct=False, fasta=False, refct=False, probability=False, ringz=False,
-        ringsig=False, pairmap=False, compare_pairmap=False, ntshape=False,
-        dmsprofile=False, bottom=False, title=False, showGrid=False,
-        bound=False, filternc=False, profile=False)
-```
-* ctfile: path to a .ct file
-* logfile: path to the file that contains the standard output from pairmapper.py
-* pairfile: path to a -pairmap.txt file
-* corrfile: path to a -allcorrs.txt file or a ringmapper output file
-* arcPlot inputs are the same as the flags for arcPlot.py
+# For arcPlot-like figures
+addCT(ax, ctpath)
+addCTCompare(ax, ctpath1, ctpath2)
+addProfile(ax, profilepath)
+addPairmap(ax, pairmappath, window=3)
+setArcPlot(ax)
+addArc(ax, i, j, window, color, alpha, panel)
+getCTPairs(ctpath)
 
-Example Usage:
---------------
+# For dotplot-like figures
+plotCorrs2D(axis, pairmap=0, allcorrs=0, bg_corrs=0, ct=0, mask=0)
+getBitmapLegendHandles()
+getCmaps()
+toBitmap(filepath, ctpath, type=['fasta', 'ct', 'corr', 'log', 'pairmap'], window=1, limit=200)
+
+# Get data from files
+ctLength(ctpath)
+pairmapSensPPV(pairpath, ctpath)
+```
+
+Example Plots
+-------------
