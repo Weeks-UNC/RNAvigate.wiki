@@ -8,9 +8,9 @@ The following is an example of how to use these functions to create a plot.
 fig, ax = plt.subplots(1, figsize=(10,10))
 
 # Make and plot the bitmaps
-ct = ap.ctToBitmap('example.ct')
-mask = ap.fastaToMask('example.fa')
-pairmap = ap.pairmapToBitmap('example-pairmap.txt', 'example.ct')
+ct = ap.toBitmap('example.ct', type='ct')
+mask = ap.toBitmap('example.fa', type='fasta')
+pairmap = ap.toBitmap('example-pairmap.txt', 'example.ct', type='pairmap')
 ap.plotCorrs2D(axis=ax, pairmap=pairmap, ct=ct, mask=mask)
 
 # Get legend handles and create legend and title
